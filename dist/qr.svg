@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- Soft Glow Filter -->
+    <filter id="qr-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g fill="#b7b2ff" filter="url(#qr-glow)" opacity="0.9">
+    <!-- QR Outer Corners (Position Detection Patterns) -->
+    <!-- Top Left -->
+    <path d="M 10 10 H 30 V 30 H 10 Z M 14 14 V 26 H 26 V 14 Z M 18 18 H 22 V 22 H 18 Z" />
+    
+    <!-- Top Right -->
+    <path d="M 70 10 H 90 V 30 H 70 Z M 74 14 V 26 H 86 V 14 Z M 78 18 H 82 V 22 H 78 Z" />
+    
+    <!-- Bottom Left -->
+    <path d="M 10 70 H 30 V 90 H 10 Z M 14 74 V 86 H 26 V 74 Z M 18 78 H 22 V 82 H 18 Z" />
+    
+    <!-- Cyber Grid/Pixels -->
+    <!-- Columns and Rows -->
+    <rect x="36" y="10" width="4" height="4" />
+    <rect x="44" y="10" width="8" height="4" />
+    <rect x="56" y="10" width="4" height="8" />
+    
+    <rect x="36" y="18" width="8" height="4" />
+    <rect x="48" y="18" width="4" height="4" />
+    
+    <rect x="10" y="36" width="4" height="8" />
+    <rect x="18" y="44" width="8" height="4" />
+    <rect x="10" y="52" width="8" height="4" />
+    
+    <rect x="36" y="36" width="12" height="4" />
+    <rect x="52" y="36" width="4" height="12" />
+    <rect x="60" y="36" width="8" height="4" />
+    
+    <rect x="36" y="44" width="4" height="8" />
+    <rect x="44" y="48" width="8" height="4" />
+    
+    <rect x="70" y="36" width="4" height="4" />
+    <rect x="78" y="36" width="4" height="8" />
+    <rect x="86" y="36" width="4" height="4" />
+    
+    <rect x="70" y="44" width="12" height="4" />
+    <rect x="86" y="48" width="4" height="12" />
+    
+    <rect x="36" y="56" width="4" height="4" />
+    <rect x="44" y="56" width="8" height="8" />
+    <rect x="56" y="56" width="4" height="4" />
+    
+    <rect x="70" y="64" width="4" height="12" />
+    <rect x="78" y="64" width="8" height="4" />
+    
+    <rect x="36" y="70" width="12" height="4" />
+    <rect x="52" y="70" width="4" height="16" />
+    <rect x="60" y="74" width="8" height="4" />
+    
+    <rect x="10" y="60" width="4" height="4" />
+    <rect x="22" y="60" width="8" height="4" />
+    
+    <rect x="36" y="78" width="4" height="8" />
+    <rect x="44" y="82" width="4" height="4" />
+    
+    <rect x="70" y="82" width="12" height="4" />
+    <rect x="86" y="82" width="4" height="8" />
+    
+    <!-- Extra aesthetic cyber lines crossing through QR -->
+    <path d="M 5 50 H 95" stroke="#9dffa6" stroke-width="1" stroke-dasharray="2 3" opacity="0.6" />
+    <path d="M 50 5 V 95" stroke="#9dffa6" stroke-width="1" stroke-dasharray="2 3" opacity="0.6" />
+  </g>
+</svg>
